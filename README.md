@@ -20,7 +20,7 @@ This repository serves as a transparent, public archive of our annual shareholde
 | Year | Theme / 核心主题 | Portfolio Return (vs. S&P 500) | Read Online (Markdown) | Original PDF |
 | :--- | :--- | :--- | :--- | :--- |
 | **2026** | **From Clever Trader to Disciplined Executor**<br>从“聪明散户”到“纪律执行者”：穿透财报与组织基因 | **+64.6%** *(vs. +9.80%)* | [中文版](./2026/2026-annual-letter-zh.md) · [English](./2026/2026-annual-letter-en.md) | [中文 PDF](./2026/KS_Capital_2026_Shareholder_Letter_ZH.pdf) · [English PDF](./2026/KS_Capital_2026_Shareholder_Letter_EN.pdf) |
-| **2025** | **Inaugural Review: Costly Tuition on the Road to Discipline**<br>首年度复盘：通往纪律之路的昂贵学费 | **-4.85%** *(vs. approx. +10.5%)* | [中文版](./2025/2025-annual-letter-zh.md) · [English](./2025/2025-annual-letter-en.md) | — |
+| **2025** | **Inaugural Review: Costly Tuition on the Road to Discipline**<br>首年度复盘：通往纪律之路的昂贵学费 | **-4.85%** *(vs. approx. +10.5%)* | [中文版](./2025/2025-annual-letter-zh.md) · [English](./2025/2025-annual-letter-en.md) | [中文 PDF](./2025/KS_Capital_2025_Shareholder_Letter_ZH.pdf) · [English PDF](./2025/KS_Capital_2025_Shareholder_Letter_EN.pdf) |
 
 ---
 
@@ -50,7 +50,9 @@ annual-shareholder-letters/
 ├── README.md                          # Overview, performance index & key excerpts
 ├── 2025/
 │   ├── 2025-annual-letter-zh.md       # 2025 致股东信（中文全文）
-│   └── 2025-annual-letter-en.md       # 2025 Annual Letter (English Full Text)
+│   ├── 2025-annual-letter-en.md       # 2025 Annual Letter (English Full Text)
+│   ├── KS_Capital_2025_Shareholder_Letter_ZH.pdf # 2025 致股东信（中文 PDF）
+│   └── KS_Capital_2025_Shareholder_Letter_EN.pdf # 2025 Annual Letter (English PDF)
 └── 2026/
     ├── 2026-annual-letter-zh.md       # 2026 致股东信（中文全文）
     ├── 2026-annual-letter-en.md       # 2026 Annual Letter (English Full Text)
