@@ -19,7 +19,7 @@ This repository serves as a transparent, public archive of our annual shareholde
 
 | Year | Theme / 核心主题 | Portfolio Return (vs. S&P 500) | Read Online (Markdown) | Original PDF |
 | :--- | :--- | :--- | :--- | :--- |
-| **2026** | **From Clever Trader to Disciplined Executor**<br>从“聪明散户”到“纪律执行者”：穿透财报与组织基因 | **+64.6%** *(vs. +9.80%)* | [中文版](./2026/2026-annual-letter-zh.md) · [English](./2026/2026-annual-letter-en.md) | [中文 PDF](./2026/2026-annual-letter-zh.pdf) · [English PDF](./2026/2026-annual-letter-en.pdf) |
+| **2026** | **From Clever Trader to Disciplined Executor**<br>从“聪明散户”到“纪律执行者”：穿透财报与组织基因 | **+64.6%** *(vs. +9.80%)* | [中文版](./2026/2026-annual-letter-zh.md) · [English](./2026/2026-annual-letter-en.md) | [中文 PDF](./2026/KS_Capital_2026_Shareholder_Letter_ZH.pdf) · [English PDF](./2026/KS_Capital_2026_Shareholder_Letter_EN.pdf) |
 | **2025** | *Inaugural Letter (Archived Internally)*<br>首年度内部备忘录 | — | *Internal Archive* | — |
 
 ---
@@ -51,8 +51,12 @@ annual-shareholder-letters/
 └── 2026/
     ├── 2026-annual-letter-zh.md       # 2026 致股东信（中文全文）
     ├── 2026-annual-letter-en.md       # 2026 Annual Letter (English Full Text)
-    ├── 2026-annual-letter-zh.pdf      # 2026 致股东信（中文排版原件）
-    └── 2026-annual-letter-en.pdf      # 2026 Annual Letter (English Typeset PDF)
+    ├── KS_Capital_2026_Shareholder_Letter_ZH.pdf # 2026 致股东信（中文排版原件）
+    ├── KS_Capital_2026_Shareholder_Letter_EN.pdf # 2026 Annual Letter (English Typeset PDF)
+    └── frameworks/
+        ├── 2027 Trading Mandate & Pre-Trade Checklist.md
+        ├── 2027_Trading_Checklist_v2_Final.pdf
+        └── Pre-Committed Falsification Dossiers.md
 ```
 
 ---
