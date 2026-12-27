@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KS Capital Partners — 2025 年度致股东信</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 20mm 18mm 20mm 18mm;
+      @top-left {
+        content: "KS CAPITAL PARTNERS (IN FORMATION)";
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-size: 8pt;
+        letter-spacing: 0.12em;
+        color: #6B7280;
+      }
+      @top-right {
+        content: "2025 年度致股东信";
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-size: 8pt;
+        color: #6B7280;
+      }
+      @bottom-left {
+        content: "仅供信息与治理复盘使用，不构成证券要约或投资建议。";
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-size: 7.5pt;
+        color: #8A92A0;
+      }
+      @bottom-right {
+        content: "第 " counter(page) " 页 / 共 " counter(pages) " 页";
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-size: 8pt;
+        color: #4B5563;
+        font-variant-numeric: tabular-nums;
+      }
+    }
+
+    @page :first {
+      @top-left { content: none; }
+      @top-right { content: none; }
+    }
+
+    * { box-sizing: border-box; }
+
+    html { background: #EEF0F3; }
+
+    body {
+      max-width: 980px;
+      margin: 32px auto;
+      padding: 36px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      color: #2C3340;
+      font-size: 10pt;
+      line-height: 1.75;
+      background: #FFFFFF;
+      box-shadow: 0 2px 18px rgba(20, 25, 35, 0.08);
+      font-variant-numeric: tabular-nums;
+      overflow-wrap: break-word;
+    }
+
+    .masthead {
+      border-top: 4px solid #141923;
+      border-bottom: 1px solid #D6DCE5;
+      padding: 18px 0 20px;
+      margin-bottom: 20px;
+    }
+
+    .kicker {
+      font-size: 8.5pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #9A7B4F;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-family: Georgia, "Songti SC", "SimSun", serif;
+      font-size: 22pt;
+      line-height: 1.35;
+      color: #141923;
+      margin: 0 0 8px;
+      font-weight: 700;
+    }
+
+    .subtitle {
+      font-size: 10.5pt;
+      color: #525B6B;
+      margin: 0 0 14px;
+    }
+
+    .epigraph {
+      border-left: 3px solid #9A7B4F;
+      padding: 6px 14px;
+      background: #FAF9F6;
+      font-family: Georgia, "Songti SC", "SimSun", serif;
+      font-style: italic;
+      color: #1F2633;
+      font-size: 9.6pt;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin: 18px 0 22px;
+    }
+
+    .kpi {
+      border: 1px solid #E2E6EC;
+      border-top: 2.5px solid #141923;
+      background: #F8F9FB;
+      padding: 10px;
+      min-width: 0;
+    }
+
+    .kpi-label {
+      font-size: 7.4pt;
+      color: #6B7280;
+      margin-bottom: 4px;
+    }
+
+    .kpi-value {
+      font-size: 13pt;
+      font-weight: 700;
+      color: #141923;
+      overflow-wrap: anywhere;
+    }
+
+    .kpi-value.neg { color: #9B2C2C; }
+    .kpi-value.pos { color: #1E6B4B; }
+
+    h2 {
+      font-family: Georgia, "Songti SC", "SimSun", serif;
+      font-size: 13pt;
+      color: #141923;
+      border-bottom: 1px solid #CBD2DC;
+      padding-bottom: 5px;
+      margin: 22px 0 10px;
+      page-break-after: avoid;
+    }
+
+    h2 .num {
+      color: #9A7B4F;
+      margin-right: 6px;
+    }
+
+    .principle {
+      background: #F4F6F9;
+      border-left: 3px solid #141923;
+      padding: 8px 12px;
+      margin: 8px 0 12px;
+      font-size: 9.4pt;
+      color: #141923;
+    }
+
+    p { margin: 0 0 9px; }
+
+    ul {
+      margin: 4px 0 12px 1.4em;
+      padding: 0;
+    }
+
+    li { margin-bottom: 6px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 16px;
+      font-size: 8.8pt;
+      page-break-inside: avoid;
+    }
+
+    th {
+      background: #141923;
+      color: #FFFFFF;
+      text-align: left;
+      padding: 7px 9px;
+      font-weight: 600;
+    }
+
+    td {
+      padding: 7px 9px;
+      border-bottom: 1px solid #E2E6EC;
+      vertical-align: top;
+    }
+
+    tr:nth-child(even) td { background: #FAFBFD; }
+
+    .num-col { text-align: right; white-space: nowrap; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 10px 0 14px;
+      page-break-inside: avoid;
+    }
+
+    .card {
+      border: 1px solid #DCE1E8;
+      background: #FFFFFF;
+      padding: 11px 13px;
+      min-width: 0;
+    }
+
+    .card-title {
+      font-weight: 700;
+      color: #141923;
+      font-size: 9.5pt;
+      margin-bottom: 5px;
+      border-bottom: 1px solid #EEF1F5;
+      padding-bottom: 4px;
+    }
+
+    .governance-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 10px 0 16px;
+      page-break-inside: avoid;
+    }
+
+    .gov-item {
+      border: 1px solid #D6DCE5;
+      background: #F9FAFC;
+      padding: 10px 12px;
+      min-width: 0;
+    }
+
+    .gov-step {
+      font-size: 7.8pt;
+      font-weight: 700;
+      color: #9A7B4F;
+    }
+
+    .gov-name {
+      font-weight: 700;
+      color: #141923;
+      margin: 2px 0 4px;
+    }
+
+    .signoff {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid #CBD2DC;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      page-break-inside: avoid;
+    }
+
+    .sig-name {
+      font-family: Georgia, "Songti SC", "SimSun", serif;
+      font-size: 13pt;
+      color: #141923;
+      font-weight: 700;
+    }
+
+    .sig-meta {
+      font-size: 8.8pt;
+      color: #525B6B;
+    }
+
+    @media screen and (max-width: 700px) {
+      body {
+        margin: 12px;
+        padding: 24px 20px;
+      }
+
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .two-col, .governance-grid { grid-template-columns: 1fr; }
+      .signoff { align-items: flex-start; }
+    }
+
+    @media print {
+      html { background: #FFFFFF; }
+
+      body {
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="masthead">
+    <div class="kicker">KS Capital Partners（筹备中）· 年度致股东信</div>
+    <h1>首年度复盘：通往纪律之路的昂贵学费</h1>
+    <div class="subtitle">2025 年度业绩审计、交易归因诊断与 2026 年治理框架</div>
+    <div class="epigraph">“事实胜于雄辩，现实是检验认知的唯一标准。”</div>
+  </div>
+
+  <div class="kpi-grid">
+    <div class="kpi">
+      <div class="kpi-label">组合年度收益</div>
+      <div class="kpi-value neg">-4.85%</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">标普 500 指数</div>
+      <div class="kpi-value pos">约 +10.5%</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">累计净亏损</div>
+      <div class="kpi-value neg">约 $3,000</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">全年交易次数</div>
+      <div class="kpi-value">238</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">期权账户净收益</div>
+      <div class="kpi-value pos">+$581</div>
+    </div>
+  </div>
+
+  <p><strong>亲爱的合伙人及未来的股东们：</strong></p>
+  <p>资本配置的第一准则，是对自己保持彻底的诚实。错误必须被正视与修正，后悔没有任何复利价值。</p>
+  <p>过去的一年里，市场波动反复提醒我：我距离自己期望成为的成熟投资者还有很长的路。在上涨的巨浪中频繁追涨杀跌，不仅让我精疲力竭，更带来了实实在在的净值回撤——正如《老人与海》中的老渔夫，在缺乏明确胜率优势的海域里徒劳搏斗。2025 年全年，标普 500 指数上涨约 +10.5%，而我个人账户录得约 -4.85% 的亏损，累计净亏损约 3,000 美元，全年交易高达 238 次。</p>
+  <p>回望这份交割单，这笔昂贵的“学费”最终沉淀为约束未来资本配置的四大核心纪律。正如沃伦·巴菲特（Warren Buffett）的两条黄金铁律所言：</p>
+  <ul>
+    <li>第一条：永远不要亏钱。</li>
+    <li>第二条：永远不要忘记第一条。</li>
+  </ul>
+
+  <h2><span class="num">一、</span>剔除无风险补偿的投机与市场噪音</h2>
+  <div class="principle"><strong>核心原则：</strong>绝不碰让你睡不着觉的工具，绝不依据新闻噪音交易。</div>
+  <p><strong>短期末日期权的代价：</strong>2025 年 9 月 18 日开盘，我受短期消息刺激，在没有安全边际的情况下追高买入 30 张次日到期的英特尔（INTC）看涨期权，行权价分别为 $26、$26.5 和 $27，权利金总投入高达 $15,590。面对剧烈的盘面波动，我在不到一小时内被迫止损平仓，单日仅 INTC 看涨期权便亏损 $1,049，占全年总亏损的约三分之一。若非同伴 Jack 提醒我果断平仓、控制风险，隔夜理论最大敞口将面临极其惨重的损失。</p>
+  <p><strong>信息链条的劣势：</strong>当一条“利好消息”传到个人投资者耳中时，量化算法早已完成定价。试图在消息面上与机构交易系统拼手速，本质上是一场负和博弈。</p>
+  <p><strong>衍生品的正确定位：</strong>2025 年全年，期权账户整体录得 +$581 的微薄净收益，但结构极度失衡：基于安全边际卖出拼多多（PDD）看跌期权稳健贡献了 +$988，却几乎被情绪化的追高期权吞噬殆尽。借鉴巴菲特与段永平的实践，衍生品严格限定在两种制度化策略内：</p>
+  <div class="two-col">
+    <div class="card">
+      <div class="card-title">1. 备兑看涨（Covered Call）</div>
+      仅在持有正股且愿意在目标估值出让筹码时卖出看涨期权，以获取可预期的年化权利金收益。
+    </div>
+    <div class="card">
+      <div class="card-title">2. 现金担保看跌（Cash-Secured Put）</div>
+      仅针对基本面深度理解、且在行权价位真正愿意长期持有的优质公司卖出看跌期权。
+    </div>
+  </div>
+
+  <h2><span class="num">二、</span>建立系统化复盘机制，杜绝重复犯错</h2>
+  <div class="principle"><strong>核心原则：</strong>绝不在同一个地方跌倒两次，用制度对抗记忆美化。</div>
+  <p><strong>京东（JD）与迈威尔（MRVL）的教训：</strong>在对中概电商与二线芯片股缺乏深度基本面锚定的情况下，我多次进行短线博弈。2025 年 10 月卖出的 JD 2026 年 3 月到期、行权价 $35 的看跌期权，最终于 12 月止损，单笔亏损 -$447；迈威尔（MRVL）上的反复追高与割肉，买入均价 $84.22、卖出均价 $69.89，造成 -$573.30 的正股净亏损。</p>
+  <p><strong>设立《投资错题本》：</strong>人脑天然倾向于为亏损寻找借口。此后，每一笔失败的交易与被证伪的逻辑都必须录入正式复盘档案，如同科学实验般控制变量，确保绝不为同一个认知盲区支付两次学费。</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>交易 / 持仓</th>
+        <th>复盘要点</th>
+        <th class="num-col">损益</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>INTC 次日期权</strong></td>
+        <td>30 张看涨期权，权利金 $15,590；持仓不到一小时后平仓</td>
+        <td class="num-col">-$1,049</td>
+      </tr>
+      <tr>
+        <td><strong>JD 看跌期权</strong></td>
+        <td>2026 年 3 月到期、$35 行权价；缺乏充分的下行判断</td>
+        <td class="num-col">-$447</td>
+      </tr>
+      <tr>
+        <td><strong>MRVL 正股</strong></td>
+        <td>买入均价 $84.22，卖出均价 $69.89</td>
+        <td class="num-col">-$573.30</td>
+      </tr>
+      <tr>
+        <td><strong>PDD 现金担保看跌</strong></td>
+        <td>基于估值与安全边际的期权收益</td>
+        <td class="num-col">+$988</td>
+      </tr>
+      <tr>
+        <td><strong>PYPL / MRNA</strong></td>
+        <td>PYPL 买入逻辑与护城河判断冲突；MRNA 超出能力圈</td>
+        <td class="num-col">显著亏损</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2><span class="num">三、</span>克服“卖飞焦虑”，尊重长期复利</h2>
+  <div class="principle"><strong>核心原则：</strong>机会成本也是真金白银，绝不因短期波动打断复利进程。</div>
+  <p><strong>过早止盈的代价：</strong>2025 年上半年，我曾以极佳的早期价格持有一批人工智能与硬科技基础设施龙头，包括博通（AVGO，$225.39 清仓）、谷歌（GOOG，$171.92 减持）、特斯拉（TSLA，$288–$366 区间清仓）以及高通（QCOM，均价 $165.90 清仓），却在仅获得微薄浮盈后便悉数卖出。</p>
+  <p><strong>破除“落袋为安”的幻觉：</strong>我曾用“没到手的钱不是钱”来安慰自己，但市场用随后的主升浪给出了残酷答案：数字就是数字（Figures are figures），错过的复利就是白丢的资本。</p>
+  <p><strong>根源诊断：</strong>过早离场的本质，在于缺乏独立的企业内在价值评估体系，既没有看懂商业模式的壁垒，又被宏观噪音与短期 K 线波动左右。正如黄仁勋所言：“Strategy is about execution（战略的核心在于执行）。”当一家公司正处于时代级产业趋势的兑现期时，紧盯短期股价波动只会引发自我破坏。</p>
+
+  <h2><span class="num">四、</span>坚守能力圈与买点纪律</h2>
+  <div class="principle"><strong>核心原则：</strong>不懂不投；好公司，更需要好买点。</div>
+  <ul>
+    <li><strong>直面“知行背离”：</strong>2025 年 10 月底，我以 $69.31 买入 100 股 PayPal（PYPL），但内心清楚其核心支付入口正遭受超级 App 内嵌支付的持续侵蚀。同样，在缺乏医药研发专业知识的情况下分批买入 Moderna（MRNA），年末持仓 100 股且账面与已实现亏损显著。这让我意识到：大师的“试探性观察仓”一旦照搬到个人账户，往往会变成吞噬净值的重仓陷阱。</li>
+    <li><strong>AI 产业链的审慎观察：</strong>人工智能是确定的长期方向，但资本配置必须区分真实自由现金流与概念热度：
+      <ul>
+        <li><strong>算力基础设施：</strong>英伟达（NVDA）凭借 CUDA 生态与底层计算架构的软硬件深度耦合，交付全栈解决方案并占据产业链核心利润池；博通（AVGO）在头部云厂商定制 ASIC 领域拥有稳固壁垒。</li>
+        <li><strong>一线应用平台：</strong>微软、谷歌与苹果拥有清晰的生态护城河，但较高估值要求耐心等待合理的分批布局窗口。</li>
+        <li><strong>二线与边缘标的：</strong>面对商业化周期较长的业务（如高通的车载业务）或缺乏产能与核心壁垒的边缘公司，必须严守安全边际，拒绝盲目追高。</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h2><span class="num">五、</span>迈向 2026：建立《事前投资备忘录》制度</h2>
+  <p>到了 2025 年底（12 月 29 日），我开始尝试收敛分散的战线，将资金向核心半导体标的集中，并建立了 AMD 200 股核心持仓。为了彻底完成从“高频散户”向“纪律型资本配置者”的蜕变，自 2026 年起，每一笔主动权益买入在下单前都必须完成一份书面的《事前投资备忘录》，明确回答四个问题：</p>
+  <div class="governance-grid">
+    <div class="gov-item">
+      <div class="gov-step">要求 01</div>
+      <div class="gov-name">核心商业逻辑</div>
+      这家公司未来靠什么赚取持久、高利润率的自由现金流？
+    </div>
+    <div class="gov-item">
+      <div class="gov-step">要求 02</div>
+      <div class="gov-name">结构性护城河</div>
+      它的定价权、转换成本或生态壁垒体现在哪里？
+    </div>
+    <div class="gov-item">
+      <div class="gov-step">要求 03</div>
+      <div class="gov-name">核心风险与清仓信号</div>
+      哪些客观财务或业务指标恶化，意味着投资逻辑已被证伪？
+    </div>
+    <div class="gov-item">
+      <div class="gov-step">要求 04</div>
+      <div class="gov-name">估值锚点与目标价</div>
+      买入的安全边际与退出的估值边界在哪里？
+    </div>
+  </div>
+
+  <h2>结语：时间是最稀缺的资产</h2>
+  <p>“集中、耐心、纪律与真挚的兴趣。”——埃里希·弗洛姆《爱的艺术》</p>
+  <p>时间是人生中唯一不可再生的稀缺资本。无论是投资中的复利，还是个人认知的跃迁，都不依赖于某一次侥幸的暴利，而取决于长久的生存能力与日复一日的自律。坚持每天五公里晨跑与基础体能训练、保持高强度阅读与外语精进——优秀不是一句口号，它的计量单位是“每一天”。</p>
+  <p>我们不必非要通过“吃一堑”才能“长一智”。今天将这些教训白纸黑字地刻入制度，正是为了在未来的长跑中，稳健地收获属于时间与纪律的复利。</p>
+
+  <div class="signoff">
+    <div>
+      <div class="sig-name">Kyun Siethe（权希德）</div>
+      <div class="sig-meta">KS Capital Partners（筹备中）· 中国哈尔滨</div>
+    </div>
+    <div class="sig-meta">2025 年 12 月 31 日</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>KS Capital Partners — 2025 Annual Shareholder Letter</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 20mm 18mm 20mm 18mm;
+      @top-left {
+        content: "KS CAPITAL PARTNERS (IN FORMATION)";
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-size: 8pt;
+        letter-spacing: 0.12em;
+        color: #6B7280;
+      }
+      @top-right {
+        content: "2025 ANNUAL SHAREHOLDER LETTER";
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-size: 8pt;
+        letter-spacing: 0.12em;
+        color: #6B7280;
+      }
+      @bottom-left {
+        content: "For informational & governance review purposes only. Not an offer of securities.";
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-size: 7.5pt;
+        color: #8A92A0;
+      }
+      @bottom-right {
+        content: "Page " counter(page) " of " counter(pages);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-size: 8pt;
+        color: #4B5563;
+        font-variant-numeric: tabular-nums;
+      }
+    }
+
+    @page :first {
+      @top-left { content: none; }
+      @top-right { content: none; }
+    }
+
+    * { box-sizing: border-box; }
+
+    html { background: #EEF0F3; }
+
+    body {
+      max-width: 980px;
+      margin: 32px auto;
+      padding: 36px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      color: #2C3340;
+      font-size: 9.8pt;
+      line-height: 1.62;
+      background: #FFFFFF;
+      box-shadow: 0 2px 18px rgba(20, 25, 35, 0.08);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .masthead {
+      border-top: 4px solid #141923;
+      border-bottom: 1px solid #D6DCE5;
+      padding: 18px 0 20px;
+      margin-bottom: 20px;
+    }
+
+    .kicker {
+      font-size: 8.5pt;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #9A7B4F;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 22pt;
+      line-height: 1.2;
+      color: #141923;
+      margin: 0 0 8px;
+      font-weight: 700;
+    }
+
+    .subtitle {
+      font-size: 10.5pt;
+      color: #525B6B;
+      margin: 0 0 14px;
+    }
+
+    .epigraph {
+      border-left: 3px solid #9A7B4F;
+      padding: 6px 14px;
+      background: #FAF9F6;
+      font-family: Georgia, "Times New Roman", serif;
+      font-style: italic;
+      color: #1F2633;
+      font-size: 9.6pt;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin: 18px 0 22px;
+    }
+
+    .kpi {
+      border: 1px solid #E2E6EC;
+      border-top: 2.5px solid #141923;
+      background: #F8F9FB;
+      padding: 10px 10px;
+    }
+
+    .kpi-label {
+      font-size: 7.4pt;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #6B7280;
+      margin-bottom: 4px;
+    }
+
+    .kpi-value {
+      font-size: 13pt;
+      font-weight: 700;
+      color: #141923;
+    }
+
+    .kpi-value.neg { color: #9B2C2C; }
+    .kpi-value.pos { color: #1E6B4B; }
+
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 13pt;
+      color: #141923;
+      border-bottom: 1px solid #CBD2DC;
+      padding-bottom: 5px;
+      margin: 22px 0 10px;
+      page-break-after: avoid;
+    }
+
+    h2 .num {
+      color: #9A7B4F;
+      margin-right: 6px;
+    }
+
+    .principle {
+      background: #F4F6F9;
+      border-left: 3px solid #141923;
+      padding: 8px 12px;
+      margin: 8px 0 12px;
+      font-size: 9.4pt;
+      color: #141923;
+    }
+
+    p { margin: 0 0 9px; }
+
+    ul {
+      margin: 4px 0 12px 18px;
+      padding: 0;
+    }
+
+    li { margin-bottom: 5px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 16px;
+      font-size: 8.8pt;
+      page-break-inside: avoid;
+    }
+
+    th {
+      background: #141923;
+      color: #FFFFFF;
+      text-align: left;
+      padding: 7px 9px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+    }
+
+    td {
+      padding: 7px 9px;
+      border-bottom: 1px solid #E2E6EC;
+      vertical-align: top;
+    }
+
+    tr:nth-child(even) td { background: #FAFBFD; }
+
+    .num-col { text-align: right; white-space: nowrap; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 10px 0 14px;
+      page-break-inside: avoid;
+    }
+
+    .card {
+      border: 1px solid #DCE1E8;
+      background: #FFFFFF;
+      padding: 11px 13px;
+    }
+
+    .card-title {
+      font-weight: 700;
+      color: #141923;
+      font-size: 9.5pt;
+      margin-bottom: 5px;
+      border-bottom: 1px solid #EEF1F5;
+      padding-bottom: 4px;
+    }
+
+    .governance-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 10px 0 16px;
+      page-break-inside: avoid;
+    }
+
+    .gov-item {
+      border: 1px solid #D6DCE5;
+      background: #F9FAFC;
+      padding: 10px 12px;
+    }
+
+    .gov-step {
+      font-size: 7.8pt;
+      font-weight: 700;
+      color: #9A7B4F;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .gov-name {
+      font-weight: 700;
+      color: #141923;
+      margin: 2px 0 4px;
+    }
+
+    .signoff {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid #CBD2DC;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      page-break-inside: avoid;
+    }
+
+    .sig-name {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 13pt;
+      color: #141923;
+      font-weight: 700;
+    }
+
+    .sig-meta {
+      font-size: 8.8pt;
+      color: #525B6B;
+    }
+
+    @media screen and (max-width: 700px) {
+      body {
+        margin: 12px;
+        padding: 24px 20px;
+      }
+    }
+
+    @media print {
+      html { background: #FFFFFF; }
+
+      body {
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="masthead">
+    <div class="kicker">KS Capital Partners (In Formation) · Annual Shareholder Letter</div>
+    <h1>Inaugural Review: Costly Tuition on the Road to Discipline</h1>
+    <div class="subtitle">Full-Year 2025 Performance Audit, Attribution Diagnostics &amp; 2026 Governance Framework</div>
+    <div class="epigraph">“Facts speak louder than eloquence, and reality remains the sole arbiter of conviction.”</div>
+  </div>
+
+  <div class="kpi-grid">
+    <div class="kpi">
+      <div class="kpi-label">Portfolio Return</div>
+      <div class="kpi-value neg">-4.85%</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">S&amp;P 500 Benchmark</div>
+      <div class="kpi-value pos">~+10.5%</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Net Drawdown</div>
+      <div class="kpi-value neg">~$3,000</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Executed Trades</div>
+      <div class="kpi-value">238</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Options Net P&amp;L</div>
+      <div class="kpi-value pos">+$581</div>
+    </div>
+  </div>
+
+  <p><strong>Dear Partners and Future Shareholders,</strong></p>
+  <p>The first rule of capital allocation is radical honesty with oneself. Mistakes must be confronted and corrected; regret has zero compounding value. In 2025, reactive trading amid market volatility exposed the gap between aspiration and execution. Auditing our 238-trade ledger distilled this tuition into four foundational principles anchored by Warren Buffett’s golden rules: (1) Never lose money; (2) Never forget Rule No. 1.</p>
+
+  <h2><span class="num">I.</span> Eliminating Uncompensated Risk &amp; Market Noise</h2>
+  <div class="principle"><strong>Principle:</strong> Never touch instruments that rob you of sleep, and never trade on headline noise.</div>
+  <p>On September 18, 2025, reacting to short-term catalysts, 30 next-day Intel (INTC) call contracts ($26, $26.5, $27 strikes; $15,590 premium) were purchased and liquidated within an hour for a <strong>-$1,049</strong> single-day loss (~one-third of annual drawdown). Retail traders face structural latency disadvantages against quantitative infrastructure. While aggregate options finished at <strong>+$581</strong>, value-anchored PDD cash-secured puts (+$988) were nearly offset by short-dated directional bets.</p>
+  <div class="two-col">
+    <div class="card">
+      <div class="card-title">1. Covered Calls (Institutional Standard)</div>
+      Written solely against core equity holdings at valuations where exiting shares is acceptable, capturing predictable annualized yield.
+    </div>
+    <div class="card">
+      <div class="card-title">2. Cash-Secured Puts (Institutional Standard)</div>
+      Sold exclusively on high-conviction businesses at strike prices where long-term ownership is fully underwritten.
+    </div>
+  </div>
+
+  <h2><span class="num">II.</span> Institutionalizing Post-Mortems to Prevent Repeat Errors</h2>
+  <div class="principle"><strong>Principle:</strong> Never get fooled by the same mistake twice; use process to counter hindsight bias.</div>
+  <p>Lack of fundamental anchors drove unforced losses in JD.com and Marvell. Moving forward, every losing trade and invalidated thesis enters a formal <strong>Post-Mortem Ledger</strong>—isolating variables scientifically to eliminate repeat blind spots.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Instrument / Strategy</th>
+        <th>Context &amp; Execution Notes</th>
+        <th class="num-col">Impact</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>INTC Calls (Sep 2025)</strong></td>
+        <td>30 next-day contracts ($15,590 premium); liquidated in 1 hr after peer risk alert</td>
+        <td class="num-col">-$1,049</td>
+      </tr>
+      <tr>
+        <td><strong>JD.com Puts (Mar 2026 $35)</strong></td>
+        <td>Sold Oct without sufficient downside conviction; closed Dec</td>
+        <td class="num-col">-$447</td>
+      </tr>
+      <tr>
+        <td><strong>MRVL Equity</strong></td>
+        <td>Bought avg. $84.22, exited $69.89 on momentum/stop-loss</td>
+        <td class="num-col">-$573.30</td>
+      </tr>
+      <tr>
+        <td><strong>PDD Cash-Secured Puts</strong></td>
+        <td>Value-anchored options attribution within aggregate +$581 ledger</td>
+        <td class="num-col">+$988</td>
+      </tr>
+      <tr>
+        <td><strong>PYPL &amp; MRNA</strong></td>
+        <td>PYPL 100 sh @ $69.31 (thesis conflict); MRNA 100 sh (biotech circle gap)</td>
+        <td class="num-col">Material Loss</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2><span class="num">III.</span> Overcoming Premature Selling &amp; Respecting Compounding</h2>
+  <div class="principle"><strong>Principle:</strong> Opportunity cost is real capital; never interrupt compounding out of short-term anxiety.</div>
+  <p>Early exits from AI and semiconductor leaders—<strong>AVGO</strong> ($225.39), <strong>GOOG</strong> ($171.92), <strong>TSLA</strong> ($288–$366), and <strong>QCOM</strong> (avg. $165.90)—forfeited secular compounding. “Unrealized gains aren’t real money” proved to be a rationalization for missing an independent intrinsic valuation framework.</p>
+
+  <h2><span class="num">IV.</span> Circle of Competence &amp; Entry Discipline</h2>
+  <div class="principle"><strong>Principle:</strong> Never invest outside deep understanding, and demand a margin of safety at entry.</div>
+  <ul>
+    <li><strong>Conviction Integrity:</strong> Buying 100 PYPL shares while doubting its checkout moat, or sizing MRNA (100 shares) without biotech expertise, showed how copying “starter positions” creates concentration traps.</li>
+    <li><strong>AI Value Chain Tiers:</strong> Infrastructure leaders (NVDA full-stack/CUDA; AVGO custom ASICs) anchor profit pools; Tier-1 platforms (MSFT, GOOGL, AAPL) require phased entry; peripheral players require strict valuation discipline.</li>
+  </ul>
+
+  <h2><span class="num">V.</span> Toward 2026: Pre-Trade Governance</h2>
+  <p>Late-December consolidation began with a 200-share AMD core position. Starting in 2026, every active equity purchase requires a written <strong>Pre-Trade Investment Memo</strong> before execution:</p>
+  <div class="governance-grid">
+    <div class="gov-item">
+      <div class="gov-step">Requirement 01</div>
+      <div class="gov-name">Core Business Logic</div>
+      How the company generates durable, high-margin free cash flow.
+    </div>
+    <div class="gov-item">
+      <div class="gov-step">Requirement 02</div>
+      <div class="gov-name">Structural Moat</div>
+      Verifiable pricing power, switching costs, or ecosystem lock-in.
+    </div>
+    <div class="gov-item">
+      <div class="gov-step">Requirement 03</div>
+      <div class="gov-name">Key Risks &amp; Kill Criteria</div>
+      Objective fundamental triggers that invalidate the thesis.
+    </div>
+    <div class="gov-item">
+      <div class="gov-step">Requirement 04</div>
+      <div class="gov-name">Valuation Anchor</div>
+      Clear entry margin of safety and exit parameters.
+    </div>
+  </div>
+
+  <h2>Closing Reflections: Time as the Ultimate Asset</h2>
+  <p>“Concentration, patience, discipline, and genuine interest.” — Erich Fromm. Longevity and daily consistency—whether in capital allocation, 5 km runs, strength training, or continuous study—compound into durable mastery.</p>
+
+  <div class="signoff">
+    <div>
+      <div class="sig-name">Kyun Siethe</div>
+      <div class="sig-meta">KS Capital Partners (In Formation) · Harbin, China</div>
+    </div>
+    <div class="sig-meta">December 31, 2025</div>
+  </div>
+</body>
+</html>
