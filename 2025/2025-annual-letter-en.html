@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>KS Capital Partners — 2025 Annual Shareholder Letter</title>
   <style>
     @page {
@@ -42,6 +43,8 @@
     }
 
     * { box-sizing: border-box; }
+
+    html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 
     html { background: #EEF0F3; }
 
@@ -165,11 +168,15 @@
 
     table {
       width: 100%;
+      table-layout: fixed;
       border-collapse: collapse;
       margin: 12px 0 16px;
       font-size: 8.8pt;
       page-break-inside: avoid;
     }
+
+    thead { display: table-header-group; }
+    tr { page-break-inside: avoid; }
 
     th {
       background: #141923;
@@ -184,6 +191,7 @@
       padding: 7px 9px;
       border-bottom: 1px solid #E2E6EC;
       vertical-align: top;
+      overflow-wrap: anywhere;
     }
 
     tr:nth-child(even) td { background: #FAFBFD; }
@@ -268,6 +276,10 @@
         margin: 12px;
         padding: 24px 20px;
       }
+
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .two-col, .governance-grid { grid-template-columns: 1fr; }
+      .num-col { white-space: normal; }
     }
 
     @media print {
