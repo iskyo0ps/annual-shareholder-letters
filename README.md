@@ -6,13 +6,13 @@
 ---
 
 ## About / 关于本仓库
+**KS Capital Partners (In Formation)** is an independent investment research journal focused on hard technology, semiconductor ecosystems, and deep fundamental analysis, maintained by Kyun Siethe.
+This repository serves as a transparent, public archive of annual investment letters—documenting personal portfolio attribution, candid behavioral post-mortems, and the ongoing evolution from a technology practitioner to a disciplined capital allocator.
+Disclaimer: This repository is maintained strictly for personal recordkeeping, educational, and informational purposes. **It does not represent an active investment fund, partnership, or licensed financial entity, nor does it constitute an offer to sell, a solicitation of an offer to buy, or a recommendation of any security or investment product in any jurisdiction.**
 
-**KS Capital Partners (In Formation)** is an independent investment partnership focused on **hard technology, semiconductor ecosystems, and deep fundamental research**, managed by **Kyun Siethe**. 
-
-This repository serves as a transparent, public archive of our annual shareholder letters—documenting audited portfolio attribution, candid behavioral post-mortems, and the ongoing evolution from a technology practitioner to a disciplined capital allocator.
-
-**KS Capital Partners (In Formation)** 是由 **Kyun Siethe** 发起并管理的独立投资合伙实体，聚焦于**硬科技产业链、半导体生态与基本面深度研究**。本仓库作为公开、透明的年度致股东信档案库，完整记录实盘收益归因、诚实的行为偏差复盘，以及从科技从业者向纪律型价值投资者的进化轨迹。
-
+**KS Capital Partners (In Formation)** 是由 Kyun Siethe 维护的独立投资研究记录，聚焦于硬科技产业链、半导体生态与基本面深度分析。
+本仓库作为公开、透明的年度投资复盘信档案库，完整记录个人实盘收益归因、诚实的行为偏差复盘，以及从科技从业者向纪律型价值投资者的进化轨迹。
+免责声明：本仓库仅用于个人投资记录、学术研究与信息交流目的。**本主体并非已设立的投资基金、合伙企业或持牌金融机构，文中任何内容均不构成在任何司法管辖区出售证券的要约、购买要约的邀请或任何形式的投资建议。**
 ---
 
 ## Archive & Performance Index / 历年信件与业绩导航
